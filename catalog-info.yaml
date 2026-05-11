@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: e2e-gha-1778485483
+  description: End-to-end GHA path test
+  annotations:
+    github.com/project-slug: priyankaajbhagatt-collab/e2e-gha-1778485483
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - java
+    - spring-boot
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:guest
+  system: commerce-orderas
